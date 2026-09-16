@@ -1,6 +1,6 @@
 prSections:
     - title: My Pull Requests
-      filters: is:open author:@me
+      filters: is:open #author:@me
     - title: Needs My Review
       filters: is:open review-requested:@me
     - title: Involved
@@ -81,11 +81,7 @@ defaults:
                 width: 20
                 hidden: true
     refetchIntervalMinutes: 30
-keybindings:
-  prs:
-    - key: d
-      name: diffnav
-      command: gh pr diff --repo {{.RepoName}} {{.PrNumber}} | diffnav
+keybindings: {}
 repoPaths: {}
 theme:
     ui:
@@ -94,7 +90,7 @@ theme:
             showSeparator: true
             compact: false
 pager:
-    diff: ""
+    diff: "diffnav"
 confirmQuit: false
 showAuthorIcons: true
 smartFilteringAtLaunch: true
