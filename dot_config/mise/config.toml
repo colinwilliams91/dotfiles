@@ -1,0 +1,8 @@
+[tools]
+chezmoi = "2.72.2"
+claude = "latest"
+codex = "latest"
+gh = "latest"
+go = "latest"
+node = "26.7.0"
+opencode = "latest"
