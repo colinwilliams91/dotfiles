@@ -5,9 +5,12 @@
 	br = branch
 	ci = commit
 	st = status
+  ds = "diff --staged"
   lg = "log --decorate --pretty=format:'%C(brightyellow)%h%C(reset) %C(cyan)%ar%C(reset) %C(brightmagenta)%an%C(reset) %s %C(auto)%d%C(reset)'"
   lgg = "log --graph --decorate --all --pretty=format:'%C(brightyellow)%h%C(reset) %C(cyan)%ar%C(reset) %C(brightmagenta)%an%C(reset) %s %C(auto)%d%C(reset)'"
 	pr = "!f() { gh pr new --title \"$1\" --body \"$2\" --base \"$3\"; }; f"
+  sno = "show --name-only"
+  names = "show --name-only"
 [init]
 	defaultBranch = master
 [pull]
